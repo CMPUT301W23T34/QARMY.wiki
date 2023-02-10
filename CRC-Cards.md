@@ -1,8 +1,8 @@
 CRC Cards will be posted here: 
 
-***
+[CRC Card Maker Web (for import) ](https://echeung.me/crcmaker/)
 
-[CRC Card Maker Webpage](https://echeung.me/crcmaker/)
+***
 
 <img width="816" alt="Screenshot 2023-02-10 at 2 11 05 PM" src="https://user-images.githubusercontent.com/112932817/218198330-6c03e9e0-1e25-4289-a9f6-c6ff110cc369.png">
 
@@ -39,3 +39,325 @@ CRC Cards will be posted here:
 <img width="817" alt="Screenshot 2023-02-10 at 2 17 40 PM" src="https://user-images.githubusercontent.com/112932817/218199214-f0c52db8-cad0-4bb2-aebf-ee5ffb59cee5.png">
 
 ***
+
+EXPORTED CODE FOR THE ABOVE CLASSES GIVEN BELOW:
+(just gotta import them in the CRC card maker web)
+
+[
+  {
+    "name": "I",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Download and sign up for the app",
+      "Find QR codes",
+      "Take pictures with the app",
+      "Use the App",
+      ""
+    ],
+    "collaborators": [
+      "Player Profile",
+      "Camera Activity",
+      "Location Photo Activity",
+      "Generally: all parts of the app",
+      ""
+    ]
+  },
+  {
+    "name": "Player Profile",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Have and store name",
+      "Store contact info",
+      "Store QR codes that player has scanned",
+      "Give data to other activities for display",
+      ""
+    ],
+    "collaborators": [
+      "Main Activity",
+      "QR Fragment ",
+      "Rank Fragment",
+      "Edit Profile Activity",
+      "Startup Fragment",
+      ""
+    ]
+  },
+  {
+    "name": "QR Code",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Store general information about QR code (geolocation(s), pictures(s))",
+      "Have unique name and monster-image",
+      "Save comments and who else has scanned QR code",
+      ""
+    ],
+    "collaborators": [
+      "Main Activity",
+      "Map Activity",
+      "QR Camera & Location Photo Activity",
+      "Player Profile",
+      "Player Fragment",
+      "Add message dialog",
+      "Comment Fragment",
+      "”Scanned by” Fragment",
+      "QR Monster",
+      "QR Fragment",
+      ""
+    ]
+  },
+  {
+    "name": "Startup Fragment",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Allow user to sign up for app",
+      "Obtain username and contact email",
+      ""
+    ],
+    "collaborators": [
+      "Main Activity",
+      "Player Profile",
+      ""
+    ]
+  },
+  {
+    "name": "Main Activity",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Display username",
+      "Display settings button",
+      "Display list of QR codes scanned",
+      "Display stats about QR code",
+      ""
+    ],
+    "collaborators": [
+      "Startup Fragment",
+      "Edit Profile Activity",
+      "QR Fragment",
+      "Player Profile",
+      "Swipe Bar",
+      "QR List ArrayAdapter",
+      ""
+    ]
+  },
+  {
+    "name": "Map Activity",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Allow users to browse map and look for scanned QR code markers",
+      "Allow users to click on scanned QR code marker to view more info about that QR code",
+      ""
+    ],
+    "collaborators": [
+      "QR Fragment",
+      "Swipe Bar",
+      ""
+    ]
+  },
+  {
+    "name": "Edit Profile Activity",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Allow users to edit username and contact email"
+    ],
+    "collaborators": [
+      "Main Activity",
+      "Player Profile",
+      ""
+    ]
+  },
+  {
+    "name": "Camera Activity",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Allow user to take picture of QR code",
+      "Give user option to take photo of location",
+      "Give user option to save geolocation",
+      "Allow user to cancel and then retake photo",
+      ""
+    ],
+    "collaborators": [
+      "Swipe Bar",
+      "-Location Photo Activity",
+      "Photo Taken Dialogs",
+      "Player Profile",
+      "QR Code",
+      ""
+    ]
+  },
+  {
+    "name": "Location Photo Activity",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Allow user to take photo of location surrounding QR code",
+      "Allow user to retake photo",
+      ""
+    ],
+    "collaborators": [
+      "Photo Taken Dialogs",
+      "Camera Activity",
+      "Player profile",
+      "QR Code",
+      ""
+    ]
+  },
+  {
+    "name": "Photo Taken Dialogs",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Prompt user with screen that allows them to retake (photo location activity), cancel (camera activity), or proceed to next step"
+    ],
+    "collaborators": [
+      "Camera Activity",
+      "Location Photo Activity",
+      "QR Code",
+      "QR Fragment",
+      "Player profile",
+      ""
+    ]
+  },
+  {
+    "name": "QR Fragment",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Display QR monster nameDisplay QR monster score",
+      "Display pictures taken of the QR code",
+      "- Display the locationsDisplay comments",
+      "Display other users that have scanned the same QR Code",
+      ""
+    ],
+    "collaborators": [
+      "Player Fragment",
+      "Comment Fragment",
+      "”Scanned by” Fragment",
+      "Swipe Bar",
+      "Main Activity",
+      "Map Activity",
+      "QR Code",
+      "Camera Activity",
+      ""
+    ]
+  },
+  {
+    "name": "Add Message Dialog",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Allow players to comment on QR codes"
+    ],
+    "collaborators": [
+      "Player Profile",
+      "QR Code",
+      "Comment Fragment",
+      ""
+    ]
+  },
+  {
+    "name": "Player Fragment",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Display Username",
+      "Display player stats",
+      "Display list of QR monsters caught by player",
+      "",
+      ""
+    ],
+    "collaborators": [
+      "Rank Fragment",
+      "QR Fragment",
+      ""
+    ]
+  },
+  {
+    "name": "Rank Fragment",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Allow user to search for other players",
+      "Display player rankings",
+      ""
+    ],
+    "collaborators": [
+      "Swipe Bar",
+      "Player Fragment",
+      "Player Profile",
+      ""
+    ]
+  },
+  {
+    "name": "Comment Fragment",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Display comments left on a QR code",
+      "Allow user to add comments",
+      ""
+    ],
+    "collaborators": [
+      "QR Fragment",
+      "QR code",
+      "Add message dialog",
+      "Player Profile",
+      ""
+    ]
+  },
+  {
+    "name": "Swipe Bar",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Allow user to navigate between Main Activity, Rank Fragment, Camera Activity, Map Activity"
+    ],
+    "collaborators": [
+      "Main Activity",
+      "Rank Fragment",
+      "Camera Activity",
+      "Map Activity",
+      ""
+    ]
+  },
+  {
+    "name": "“Scanned by” Fragment",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Display other players that have scanned a QR code",
+      "Allow users to look at other player profiles",
+      ""
+    ],
+    "collaborators": [
+      "QR Fragment",
+      "Player Fragment",
+      "QR Code",
+      "Player Profile",
+      ""
+    ]
+  }
+]
