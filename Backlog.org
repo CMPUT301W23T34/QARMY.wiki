@@ -1,5 +1,6 @@
 [[https://docs.google.com/spreadsheets/d/1YLMearcBGRAkbnYAxkl_kMpDTO5m-UWAEYNxBtNfLL0/edit?usp=sharing][SpreadSheet]]
-***
+
+
 
 | ID | User Story | Priority  | Risk |
 | US 01.01.01 | As a player, I want to add new QR codes to my account | 5 | 1 |						
