@@ -1,6 +1,4 @@
-"SpreadSheet":https://docs.google.com/spreadsheets/d/1YLMearcBGRAkbnYAxkl_kMpDTO5m-UWAEYNxBtNfLL0/edit#gid=0
-
-
+[[https://docs.google.com/spreadsheets/d/1YLMearcBGRAkbnYAxkl_kMpDTO5m-UWAEYNxBtNfLL0/edit?usp=sharing][SpreadSheet]]
 ***
 
 | ID | User Story | Priority  | Risk |
