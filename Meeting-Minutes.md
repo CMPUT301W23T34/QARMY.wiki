@@ -1,4 +1,6 @@
-## Minutes
+# Feb. 8th
+
+### Minutes
 1. Took attendance
 2. Described meeting format
 3. Discussed project part 2 tasks
@@ -7,7 +9,7 @@
 6. Discussed vision for how the app will work
 7. Scheduled virtual meeting for Thurs. Feb. 9th
 
-## Tasks and Roles
+### Tasks and Roles
 * Team Leader - Kai
 * Backlog - Kai
 * ~~UML - Nick~~ (Edit: Not needed for part 2)
