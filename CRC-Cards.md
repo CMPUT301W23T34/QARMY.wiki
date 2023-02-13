@@ -41,13 +41,23 @@ CRC Cards will be posted here:
 
 ![Screen Shot 2023-02-13 at 1 15 47 PM](https://user-images.githubusercontent.com/69447243/218565402-d55d9b6a-f463-4f63-832e-7959055647c9.png)
 
+![Screen Shot 2023-02-13 at 1 23 45 PM](https://user-images.githubusercontent.com/69447243/218567113-f51e7ace-80b7-41e1-b842-4d56cb4316fc.png)
+
+![Screen Shot 2023-02-13 at 1 24 05 PM](https://user-images.githubusercontent.com/69447243/218567129-77b4ef72-db2c-410f-9d85-c302765b66e5.png)
+
+![Screen Shot 2023-02-13 at 1 24 26 PM](https://user-images.githubusercontent.com/69447243/218567149-155400d2-438f-43bc-806c-c8cf18dd0140.png)
+
+
+
+
 
 ***
 
 EXPORTED CODE FOR THE ABOVE CLASSES GIVEN BELOW:
 (just gotta import them in the CRC card maker web)
 
-[
+
+  [
   {
     "name": "I",
     "superclasses": "",
@@ -362,6 +372,49 @@ EXPORTED CODE FOR THE ABOVE CLASSES GIVEN BELOW:
       "QR Code",
       "Player Profile",
       ""
+    ]
+  },
+  {
+    "name": "Database",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Stores Information about QR codes",
+      "Stores Information and scores of users"
+    ],
+    "collaborators": [
+      "Most of classes",
+      ""
+    ]
+  },
+  {
+    "name": "Comment",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Hold user comment for image"
+    ],
+    "collaborators": [
+      "QR Code",
+      "QR Fragment",
+      "I"
+    ]
+  },
+  {
+    "name": "Image",
+    "superclasses": "",
+    "subclasses": "",
+    "type": 1,
+    "responsibilities": [
+      "Hold photo of QR"
+    ],
+    "collaborators": [
+      "Database",
+      "QR Fragment",
+      "QR Code",
+      "I"
     ]
   }
 ]
