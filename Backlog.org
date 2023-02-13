@@ -3,26 +3,26 @@
 
 
 | ID | User Story | Priority  | Risk |
-| US 01.01.01 | As a player, I want to add new QR codes to my account | 5 | 1 |						
-| US 01.02.01 | As a player, I want to see what QR codes I have added to my account | 5 | 1 |
-| US 01.03.01 | As a player, I want to remove QR codes from my account | 4 | 1 |
-| US 01.04.01 | As a player, I want to see my highest and lowest-scoring QR codes | 3 | 1 |
-| US 01.05.01 | As a player, I want to see the sum of scores of QR codes that I have scanned | 3 | 1 |
-| US 01.06.01 | As a player, I want to see the total number of QR codes that I have scanned | 3 | 1 |
-| US 01.07.01 | As a player, I want to see other player’s profiles | 2 | 4 |
-| US 02.01.01 | As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object | 5 | 5 |
-| US 02.02.01 | As a player, I want to be able to comment on QR codes | 1 | 2 | 
-| US 02.03.01 | As a player, I want to be able to browse QR codes that other players have scanned | 3 | 4 |
-| US 02.04.01 | As a player, I want to see that other players have scanned the same QR code | 2 | 3 |
-| US 02.05.01 | As a player, I want QR codes to have a unique human-readable name | 3 | 5 |
-| US 02.06.01 | As a player, I want to see a visual representation of a QR code relatively unique to that QR code | 2 | 4 |
-| US 04.01.01 | As a player, I want a profile with a unique username and my contact information | 3 | 4 |
-| US 04.02.01 | As a player, I do not want to log into my application using a username and password as my device can identify me | 2 | 3 |
-| US 05.01.01 | As a player, I want to search for other players by username | 3 | 2 | 
-| US 05.02.01 | As a player, I want to search for nearby QR codes by using geolocation | 3 | 4 |
-| US 06.01.01 | As a player, I want to see a map of geo-locations of nearby QR codes | 2 | 4 |
-| US 07.01.01 | As a player, I want to see game-wide high scores of all players | 2 | 3 | 
-| US 07.02.01 | As a player, I want an estimate of my ranking for the highest-scoring unique QR code | 1 | 4 |
-| US 08.01.01 | As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport | 1 | 1 |
-| US 08.02.01 | As a player, I want to be able to decline recording geolocation for privacy reasons | 1 | 1 |
-| US 09.01.01 | As an owner, I don’t want to store big images online | 1 | 1 |
+| US 01.01.01 | As a player, I want to add new QR codes to my account | 5 | Medium |						
+| US 01.02.01 | As a player, I want to see what QR codes I have added to my account | 5 | Low |
+| US 01.03.01 | As a player, I want to remove QR codes from my account | 4 | Low |
+| US 01.04.01 | As a player, I want to see my highest and lowest-scoring QR codes | 3 | Low |
+| US 01.05.01 | As a player, I want to see the sum of scores of QR codes that I have scanned | 3 | Low |
+| US 01.06.01 | As a player, I want to see the total number of QR codes that I have scanned | 3 | Low |
+| US 01.07.01 | As a player, I want to see other player’s profiles | 2 | Medium |
+| US 02.01.01 | As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object | 5 | High |
+| US 02.02.01 | As a player, I want to be able to comment on QR codes | 1 | Low | 
+| US 02.03.01 | As a player, I want to be able to browse QR codes that other players have scanned | 3 | Medium |
+| US 02.04.01 | As a player, I want to see that other players have scanned the same QR code | 2 | Medium |
+| US 02.05.01 | As a player, I want QR codes to have a unique human-readable name | 3 | High |
+| US 02.06.01 | As a player, I want to see a visual representation of a QR code relatively unique to that QR code | 2 | Medium |
+| US 04.01.01 | As a player, I want a profile with a unique username and my contact information | 3 | Medium |
+| US 04.02.01 | As a player, I do not want to log into my application using a username and password as my device can identify me | 2 | Medium |
+| US 05.01.01 | As a player, I want to search for other players by username | 3 | Low | 
+| US 05.02.01 | As a player, I want to search for nearby QR codes by using geolocation | 3 | Medium |
+| US 06.01.01 | As a player, I want to see a map of geo-locations of nearby QR codes | 2 | Medium |
+| US 07.01.01 | As a player, I want to see game-wide high scores of all players | 2 | Medium | 
+| US 07.02.01 | As a player, I want an estimate of my ranking for the highest-scoring unique QR code | 1 | Medium |
+| US 08.01.01 | As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport | 1 | Low |
+| US 08.02.01 | As a player, I want to be able to decline recording geolocation for privacy reasons | 1 | Low |
+| US 09.01.01 | As an owner, I don’t want to store big images online | 1 | Low |
