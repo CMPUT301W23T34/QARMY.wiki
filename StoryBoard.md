@@ -5,4 +5,4 @@ Using figma will be posted here:
 
 ***
 
-![storyboard2](https://user-images.githubusercontent.com/67755286/218587836-d201a711-991d-4c36-9bba-46601a5c8616.png)
+![storyboard1](https://user-images.githubusercontent.com/97479415/218588591-1d1cd9a8-e0c6-4708-b49d-368b4cb00964.png)
