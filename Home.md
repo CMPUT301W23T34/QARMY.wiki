@@ -4,17 +4,17 @@
 
 Team Members:
 
-yghaznav 
+* yghaznav 
 
-nmellon 
+* nmellon 
 
-kluedema
+* kluedema
  
-emereony 
+* emereony 
 
-japkirat
+* japkirat
 
-bamerkos
+* bamerkos
                                    
 The Different Tasks and Parts of the Project are explained on this home page
 
