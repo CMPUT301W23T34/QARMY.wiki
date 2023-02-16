@@ -1,5 +1,21 @@
 **Welcome to the QARMY wiki!**
 
+                                                                           Team 34, CMPUT 301 
+
+Team Members:
+
+yghaznav 
+
+nmellon 
+
+kluedema
+ 
+emereony 
+
+japkirat
+
+bamerkos
+                                   
 The Different Tasks and Parts of the Project are explained on this home page
 
 
