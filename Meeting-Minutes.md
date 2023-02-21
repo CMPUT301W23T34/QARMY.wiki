@@ -11,7 +11,16 @@
 2.5) Jessica helped with UML
 2.6) Yas came up with database design as well with Kai
 
-3) Talked about Github board
+3) Talked about Github board, decided to continue with what we are currently doing in the projects tab
+4) Nicholas walked through UML
+5) Discussed Yas and Kai's database design
+
+
+### Tasks for Sprint 2
+1. Draw Database diagram and Link/Implement Database with Android Studio - **Kai, Yas**
+2. Write code for add, view in list, and remove - **Jap, Brett**
+3. Look into write code for Camera and QR scanning libraries, such that they can be linked with basic functionality next week -- **Nicholas**
+4. Create files for the 3 main activities and create swipe bar that goes between them - **Jessica**
 
 ###
 
