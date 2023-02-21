@@ -1,3 +1,20 @@
+# Feb 21st
+
+### Minutes
+1. Took attendance (everyone here)
+2. Discussed what each person accomplished: 
+
+2.1) Brett setup android studio project, going to continue working on that this week
+2.2) Kai came up with database design, starting to put it into app
+2.3) Nicholas did UML 
+2.4) Jap helped set up android studio project
+2.5) Jessica helped with UML
+2.6) Yas came up with database design as well with Kai
+
+3) Talked about Github board
+
+###
+
 # Feb 14th
 
 ### Minutes
