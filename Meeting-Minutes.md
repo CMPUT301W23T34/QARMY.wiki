@@ -3,12 +3,12 @@
 ### Minutes
 1. Took attendance
 2. Discussed what each person accomplished:
-    2.1) Brett continued with setup of the project
-    2.2) Kai implemented the database design into the app
-    2.3) Nicholas started looking into the Zebra Crossings library
-    2.4) Jap got the swipe navigation between the three primary activities
-    2.5) Jessica got started with the swipe navigation, but Jap finished it first
-    2.6) Yas was absent, but also helped implement the database design into the app
+   2.1) Brett continued with setup of the project
+   2.2) Kai implemented the database design into the app
+   2.3) Nicholas started looking into the Zebra Crossings library
+   2.4) Jap got the swipe navigation between the three primary activities
+   2.5) Jessica got started with the swipe navigation, but Jap finished it first
+   2.6) Yas was absent, but also helped implement the database design into the app
 3. Discussed with TA about the necessity of having all parts completed. We will be given a 0 if we are missing any deliverables for part 3.
 4. Discussed how to handle QR codes that are identical, but scanned in multiple places.  We will have to talk with the client to get clearer specifications.
 
@@ -27,12 +27,12 @@
 ### Minutes
 1. Took attendance (everyone here)
 2. Discussed what each person accomplished: 
-    a) Brett setup android studio project, going to continue working on that this week
-    b) Kai came up with database design, starting to put it into app
-    c) Nicholas did UML 
-    d) Jap helped set up android studio project
-    e) Jessica helped with UML
-    f) Yas came up with database design as well with Kai
+   a) Brett setup android studio project, going to continue working on that this week
+   b) Kai came up with database design, starting to put it into app
+   c) Nicholas did UML 
+   d) Jap helped set up android studio project
+   e) Jessica helped with UML
+   f) Yas came up with database design as well with Kai
 3) Talked about GitHub board, decided to continue with what we are currently doing in the projects tab
 4) Nicholas walked through UML
 5) Discussed Yas and Kai's database design
