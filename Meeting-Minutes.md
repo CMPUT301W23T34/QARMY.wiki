@@ -27,12 +27,12 @@
 ### Minutes
 1. Took attendance (everyone here)
 2. Discussed what each person accomplished: 
-   a) Brett setup android studio project, going to continue working on that this week
-   b) Kai came up with database design, starting to put it into app
-   c) Nicholas did UML 
-   d) Jap helped set up android studio project
-   e) Jessica helped with UML
-   f) Yas came up with database design as well with Kai
+   1. Brett setup android studio project, going to continue working on that this week
+   2. Kai came up with database design, starting to put it into app
+   3. Nicholas did UML 
+   4. Jap helped set up android studio project
+   5. Jessica helped with UML
+   6. Yas came up with database design as well with Kai
 3) Talked about GitHub board, decided to continue with what we are currently doing in the projects tab
 4) Nicholas walked through UML
 5) Discussed Yas and Kai's database design
