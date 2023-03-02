@@ -17,7 +17,7 @@
 ### Tasks for Sprint 3
 1. Begin working on the in-app map - **Jap**
 2. Continue working on the database, getting add/deletes for QR codes set up - **Kai**
-3. Finish looking at Zebra Crossings, and start implementing the QR code scanning into the app - **Nicholas, Brett*
+3. Finish looking at Zebra Crossings, and start implementing the QR code scanning into the app - **Nicholas, Brett**
 4. Begin work on the rankings screen - **Nicholas**
 5. Rework the QR code class to calculate scores, names, etc. based on a hash - **Brett**
 6. Create the login page, and player profile class - **Jessica**
