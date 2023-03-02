@@ -3,12 +3,12 @@
 ### Minutes
 1. Took attendance
 2. Discussed what each person accomplished:
-   2.1) Brett continued with setup of the project
-   2.2) Kai implemented the database design into the app
-   2.3) Nicholas started looking into the Zebra Crossings library
-   2.4) Jap got the swipe navigation between the three primary activities
-   2.5) Jessica got started with the swipe navigation, but Jap finished it first
-   2.6) Yas was absent, but also helped implement the database design into the app
+   1. Brett continued with setup of the project
+   2. Kai implemented the database design into the app
+   3. Nicholas started looking into the Zebra Crossings library
+   4. Jap got the swipe navigation between the three primary activities
+   5. Jessica got started with the swipe navigation, but Jap finished it first
+   6. Yas was absent, but also helped implement the database design into the app
 3. Discussed with TA about the necessity of having all parts completed. We will be given a 0 if we are missing any deliverables for part 3.
 4. Discussed how to handle QR codes that are identical, but scanned in multiple places.  We will have to talk with the client to get clearer specifications.
 
