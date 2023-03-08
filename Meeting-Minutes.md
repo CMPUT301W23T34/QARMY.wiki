@@ -1,3 +1,28 @@
+# Mar 7th
+1. Attendance - everyone is here.
+2. Stephen wants everyone to update completed tasks on discord so that merging and tests can be completed
+3. Stephen also said to make list of user stories (half has to be done!)
+4. Talked about what was done:
+   1. Nicholas finished scanning QR code and is in pull request. 
+   2. Jap worked on Map, working partially but a bit buggy.
+   3. Kai implemented Database queries.
+   4. Brett worked on QR code object itself and did score, name methods for that.
+   5. Jessica worked on the user profile page, including registration and login. 
+   6. Yasmin working on QR code fragment, and visual representation and will help Jap with the Map. 
+5. Tasks for next Week Deadline (Sprint 4)
+   1. UML updating - **Nicholas** (on Saturday)
+   2. Backlog updating - everyone continue to do this
+   3. Github Actions and Testing set up - **Brett**
+   4. Map - **Jap and Yas**
+   5. Documentation (Javadocs) - **everyone on weekend**
+   6. Refactor so that everything is clean - everyone as we go
+   7. Rank List - **Nicholas**
+   8. QR code Fragment will visual representation - **Yas**
+   9. Finish registration/login page - **Jessica** 
+  10. TESTING - **EVERYONE**
+
+
+
 # Mar 5th
 
 ### Minutes (Review and Mini-Meeting)
