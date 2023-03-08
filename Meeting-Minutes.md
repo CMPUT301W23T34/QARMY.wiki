@@ -1,3 +1,15 @@
+# Mar 5th
+
+### Minutes
+1. Brett, Nicholas, and Kai discussed what each person had done, and next steps.
+   1. Brett did Scoring system.
+   2. Nicholas close to finishing ZXing scanning (Kai helped)
+   3. Kai continued implementing database in app and other misc. things.
+2. Next Steps:
+   1. Brett doing Hashing given the string from Nicholas' scanning set up.
+   2. Nicholas finish scanning and work on rank activity.
+
+
 # Feb 28th
 
 ### Minutes
