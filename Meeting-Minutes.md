@@ -1,6 +1,6 @@
 # Mar 5th
 
-### Minutes
+### Minutes (Review and Mini-Meeting)
 1. Brett, Nicholas, and Kai discussed what each person had done, and next steps.
    1. Brett did Scoring system.
    2. Nicholas close to finishing ZXing scanning (Kai helped)
