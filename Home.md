@@ -1,11 +1,11 @@
 **Welcome to the QARMY wiki!**
 
                                                                            Team 34, CMPUT 301 
-
+ 
 Team Members:
 
-* yghaznav 
-
+* yghaznav  
+   
 * nmellon 
 
 * kluedema
