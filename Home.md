@@ -32,6 +32,8 @@ The Different Tasks and Parts of the Project are explained on this home page
 
 [UI MOCKUP](https://github.com/CMPUT301W23T34/QARMY/wiki/User-Interface-Mockup)
 
+[Meeting Minutes](https://github.com/CMPUT301W23T34/QARMY/wiki/Meeting-Minutes)
+
 
 ***
 
