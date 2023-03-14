@@ -1,4 +1,28 @@
+# Mar 14th
+
+### Minutes
+1. Attendance - Everyone is here
+2. Talked about what everyone did
+     1. Nicholas did most of Rank Activity and UML
+     2. Jap made map not buggy 
+     3. Jessica finished registration and profile stuff
+     4. Brett set up Github Actions and did lots of documentation and testing
+     5. Kai worked on QR List fragment and integrating all changes. Lots of everything.
+     6. Yas worked on Visual Rep (Monster visual) and QR Info/Pop-up fragment, and started comments/scanned by features.
+3. What we are going to work on
+     1. Nicholas is going to do searching in rank activity and getting own user rank to pop up.
+     2. Jap is going to put markers on and get QR fragments to pop up when clicked
+     3. Brett is going to do colour scheme and testing
+     4. Kai is going to work on app architecture/organization/refactoring, and adding tests
+     5. Yas is going to finish QRCode visual rep activity (scanned by, lat/long stuff)
+     6. Jessica is going to finish comments.
+
+
+
+
 # Mar 7th
+
+###Minutes
 1. Attendance - everyone is here.
 2. Stephen wants everyone to update completed tasks on discord so that merging and tests can be completed
 3. Stephen also said to make list of user stories (half has to be done!)
