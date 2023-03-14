@@ -16,6 +16,15 @@
      4. Kai is going to work on app architecture/organization/refactoring, and adding tests
      5. Yas is going to finish QRCode visual rep activity (scanned by, lat/long stuff)
      6. Jessica is going to finish comments.
+4. Other issues we discussed
+     1. Database and user will be global (keep in container inside App object)
+     2. Had architecture discussion
+     3. TDD is what we are doing now! Mandatory!
+5. Demo with Stephen UML Notes
+     1. Less Messy UML
+     2. Fixed Dashed Line
+     3. Empty Classes need changing
+     4. Change Standard procedure line
 
 
 
