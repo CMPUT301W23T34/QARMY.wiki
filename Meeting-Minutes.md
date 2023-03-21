@@ -1,6 +1,6 @@
 # Mar 21st
 
-###Minutes
+### Minutes
 1. Attendance - everyone but Jessica, and Yas (at dance) are here
 2. Talked about everyone did
      1. Kai is working on fixing tests due to registration activity faults. He is also making mock database
