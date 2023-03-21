@@ -1,3 +1,22 @@
+# Mar 21st
+
+###Minutes
+1. Attendance - everyone but Jessica, and Yas (at dance) are here
+2. Talked about everyone did
+     1. Kai is working on fixing tests due to registration activity faults. He is also making mock database
+     2. Brett worked on colour scheme (changed colours, themes)
+     3. Nicholas worked on RankActivity search and user rank feature. Close to finishing. Will do so today/tmrw.
+     4. Jap got markers to show up on map and clicking on markers gets you to QR fragment.
+3. What we are going to do next.
+     1. Kai is going to finish what he was working on (tests/refactoring)
+     2. Nicholas finishes up his stuff and makes player profile activity/fragment
+     3. Jap going to test map and work on scanning pop-up fragment stuff
+     4. Brett going to work on scanning pop-up stuff
+4. Stephen Notes
+     1. 100 kB around for image storing (compress images into smaller resolution/size (eg 40p), store as bitmap in database or svg)
+
+
+
 # Mar 14th
 
 ### Minutes
