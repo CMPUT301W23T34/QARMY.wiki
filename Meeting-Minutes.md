@@ -1,3 +1,25 @@
+# Mar 28th
+
+### Minutes
+1. Attendance - everyone is here
+2. Talked about what everyone did
+     1. Kai - dependency injection, refactory
+     2. Brett - QR code scan activity and geolocation
+     3. Jessica - Comments
+     4. Yas - User rep fragment and scanning QR code fragment
+     5. Jap - worked on same stuff as Brett.
+     6. Nicholas - rank search and other player profile
+3. What are we going to do
+     1. Kai is going to merge stuff and do refactoring
+     2. Brett is going to do tests and support others and finish storyboard/UI
+     3. Yas and Jessica doing UML
+     4. Nicholas will Connect player profile with scanned by list, write tests etc.
+     5. Jap is doing image compression and connect with database
+
+
+
+
+
 # Mar 21st
 
 ### Minutes
@@ -13,7 +35,7 @@
      3. Jap going to test map and work on scanning pop-up fragment stuff
      4. Brett going to work on scanning pop-up stuff
 4. Stephen Notes
-     1. 100 kB around for image storing (compress images into smaller resolution/size (eg 40p), store as bitmap in database or svg)
+     1. 100 kB around for image storing (compress images into smaller resolution/size (eg 480p), store as bitmap in database or svg)
 
 
 
