@@ -1,7 +1,6 @@
 Using figma will be posted here:
 
-[Storyboard ](https://www.figma.com/file/jJbWVEihRw3ju9rZG7GhC5/QArmy?node-id=0%3A10&t=JUgADbxQVZGpcmjt-0)
-
+[StoryBoard in Figma](https://www.figma.com/file/jJbWVEihRw3ju9rZG7GhC5/QArmy?node-id=0%3A10&t=N6PVRBCX4uuOKiAs-1)
 
 Updated as of Part 4. 
 
