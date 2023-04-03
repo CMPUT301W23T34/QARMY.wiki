@@ -6,7 +6,7 @@ Updated as of Part 4. Right click to download.
 
 ***
 
-![UML](https://user-images.githubusercontent.com/112932817/229632801-c58e3075-ae92-4ad4-bbb6-66fd11e872ee.png)
+![UML](https://user-images.githubusercontent.com/112932817/229633475-cf9013d9-507b-4e8b-9cf6-345a50fb0537.png)
 
 
 Updated as of Part 3. Right click to download.
