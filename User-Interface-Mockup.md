@@ -1,5 +1,12 @@
 User interface will be posted here: 
 
+Updates as of Part 4.
+
+***
+
+![mockup](https://user-images.githubusercontent.com/112932817/229437227-18ff6a14-494e-4c82-b577-ba8a3a465804.png)
+
+
 Updated as of Part 3.
 
 ***
