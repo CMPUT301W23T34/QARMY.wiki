@@ -1,5 +1,7 @@
 UML will be posted here: 
 
+[UML on Diagram.net](https://drive.google.com/file/d/17JnBbrdUNpebM3LBtGwgbFzVo3tjsjtZ/view?usp=sharing)
+
 Updated as of Part 4. Right click to download.
 
 ***
