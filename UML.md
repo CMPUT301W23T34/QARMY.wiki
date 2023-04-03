@@ -1,5 +1,11 @@
 UML will be posted here: 
 
+Updated as of Part 4. Right click to download.
+
+***
+
+
+
 Updated as of Part 3. Right click to download.
 
 ***
