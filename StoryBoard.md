@@ -1,5 +1,8 @@
 Using figma will be posted here:
 
+[Storyboard ](https://www.figma.com/file/jJbWVEihRw3ju9rZG7GhC5/QArmy?node-id=0%3A10&t=JUgADbxQVZGpcmjt-0)
+
+
 Updated as of Part 4. 
 
 ***
@@ -8,8 +11,6 @@ Updated as of Part 4.
 
 
 Updated as of part 3.
-
-[Storyboard ](https://www.figma.com/file/jJbWVEihRw3ju9rZG7GhC5/QArmy?node-id=0%3A10&t=JUgADbxQVZGpcmjt-0)
 
 ***
 
